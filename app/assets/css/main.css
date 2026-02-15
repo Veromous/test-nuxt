@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@layer base {
+  :root {
+    --font-sans: 'Public Sans', sans-serif;
+  }
+}
+
+body {
+  background: rgb(246 246 248 / var(--tw-bg-opacity, 1));
+}
